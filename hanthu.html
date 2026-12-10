@@ -260,7 +260,7 @@
       -webkit-tap-highlight-color: transparent;
     }
     .folder[open] .polaroid-open { pointer-events: auto }
-    .polaroid-open:focus-visible, .focus-stage:focus-visible, .focus-close:focus-visible {
+    .polaroid-open:focus-visible, .focus-close:focus-visible {
       outline: 2px solid #7aa2f7;
       outline-offset: 3px;
     }
@@ -311,6 +311,7 @@
     .focus-stage {
       width: 100%;
       aspect-ratio: .83;
+      outline: none;
       perspective: 1100px;
       touch-action: pan-y pinch-zoom;
       cursor: grab;
