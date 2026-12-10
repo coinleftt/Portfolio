@@ -299,14 +299,15 @@
       padding: 0;
       border: 1px solid #a9b1d6;
       border-radius: 50%;
-      background: #16161d;
+      background: var(--separator);
       color: #c0caf5;
       opacity: 0;
       cursor: pointer;
-      transition: opacity .24s ease, border-color .2s ease, background .2s ease;
+      transition: opacity .24s ease, border-color .2s ease;
     }
+    [data-theme="light"] .focus-close { background: transparent }
     .photo-viewer[data-shown] .focus-close { opacity: 1 }
-    .focus-close:hover { border-color: #c0caf5; background: #2f334d }
+    .focus-close:hover { border-color: #c0caf5 }
     .focus-close svg { width: 20px; height: 20px }
     .focus-stage {
       width: 100%;
